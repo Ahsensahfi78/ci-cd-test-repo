@@ -28,7 +28,7 @@ jobs:
           cache: npm
 
       - name: Install dependencies
-        run: npm ci
+        run: npm test:ci
 
       - name: Verify application
         run: npm run verify
